@@ -3,7 +3,7 @@
 """
 Meu Primeiro Programa em Python
 Autor: Bruno Henrique Maresi de Moura
-Data: [Data de Hoje]
+Data: [12/05/2026]
 Descrição: Programa básico para aprender GitHub
 """
 
